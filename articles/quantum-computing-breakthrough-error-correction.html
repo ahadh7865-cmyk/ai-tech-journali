@@ -194,38 +194,24 @@
       <!-- Article Content Body -->
       <div class="article-body-wrapper">
         <div class="article-content">
-                <p class="article-lead-deck">In what physicists are heralding as the most significant hardware milestone since the invention of the transistor, experimental quantum processors have achieved a critical tipping point: fault-tolerant logical qubits that exhibit lower error rates than their underlying physical components.</p>
-
-      <p>For more than three decades, the quantum computing sector was constrained by the <strong>NISQ (Noisy Intermediate-Scale Quantum)</strong> bottleneck. While laboratories could assemble hundreds of raw physical qubits, environmental decoherence, thermal phonons, and stray electromagnetic fields inevitably scrambled delicate superpositions before complex algorithms could execute.</p>
-
-      <h2>The Mechanics of Neutral-Atom Error Correction</h2>
-      <p>The breakthrough was achieved not via traditional superconducting circuits cooled in dilution refrigerators, but through <strong>neutral-atom optical tweezer arrays</strong>. By trapping hundreds of identical rubidium and ytterbium atoms in laser optical lattices within room-temperature vacuum chambers, physicists demonstrated dynamic qubit rearrangement in real time.</p>
-
-      <p>Crucially, this architecture enabled the implementation of dual-layer transversal surface codes:</p>
-      <ul>
-        <li><strong>Physical Entanglement:</strong> Groups of physical qubits are woven together so that quantum information is non-locally distributed across the collective manifold.</li>
-        <li><strong>Syndrome Extraction:</strong> Ancilla qubits continuously monitor parity checks without collapsing the underlying superposition.</li>
-        <li><strong>Active Error Suppression:</strong> When a cosmic ray or phase fluctuation strikes a physical atom, the quantum state is reconstructed before algorithmic corruption propagates.</li>
-      </ul>
-
-      <div class="takeaways-box">
-        <div class="takeaways-title">Fault-Tolerant Milestone Specifications</div>
-        <ul>
-          <li><strong>Logical Qubit Count:</strong> 48 fully entangled fault-tolerant logical qubits.</li>
-          <li><strong>Two-Qubit Logical Gate Fidelity:</strong> 99.92%, exceeding the fault-tolerance threshold.</li>
-          <li><strong>Code Distance:</strong> d=7 surface code capable of correcting up to three simultaneous arbitrary physical faults.</li>
-        </ul>
-      </div>
-
-      <blockquote class="pull-quote">
-        "We have officially crossed from the noisy intermediate-scale quantum era into the dawn of error-corrected fault tolerance."
-        <span class="pull-quote-author">—, Senior Quantum Reporter</span>
-      </blockquote>
-
-      <h2>Implications for Post-Quantum Cryptography (PQC)</h2>
-      <p>While mainstream media frequently fixates on the theoretical threat to public-key encryption, the immediate consequence is an aggressive mandate for enterprise migration. Organizations storing sensitive encrypted communications under 'Harvest Now, Decrypt Later' espionage threats must accelerate NIST Post-Quantum Cryptography standards.</p>
-
-      <p>Transitioning legacy infrastructure to Kyber (ML-KEM) and Dilithium (ML-DSA) is no longer a theoretical exercise for 2035; with logical qubits scaling exponentially, enterprise cybersecurity perimeters must achieve post-quantum compliance before 2028.</p>
+<p class="article-lead-deck">Quantum error correction is a central requirement for building useful large-scale quantum computers. It addresses the fragility of quantum information by encoding logical information across multiple physical components and detecting errors without directly measuring the encoded state.</p>
+<h2>Why physical qubits are fragile</h2>
+<p>Qubits are affected by noise from their environment and imperfections in control operations. Errors can arise from energy loss, unwanted phase changes, imperfect gates, measurement faults and crosstalk. A quantum circuit becomes less reliable as operations accumulate unless the hardware and error-management methods are sufficiently effective.</p>
+<p>Simply adding more physical qubits does not automatically solve the problem. The system must encode information in a way that allows errors to be detected and corrected, and the physical error rates must be low enough for the chosen code and architecture to work.</p>
+<h2>Physical and logical qubits</h2>
+<p>A physical qubit is a hardware element, such as a superconducting circuit, trapped ion, neutral atom or another quantum system. A logical qubit is an encoded unit of quantum information distributed across multiple physical qubits. The code measures carefully chosen properties called syndromes to reveal information about errors without revealing the logical quantum state itself.</p>
+<p>Different codes make different trade-offs in overhead, connectivity, error thresholds and operation requirements. Surface-code approaches are widely studied, while other architectures explore bosonic codes, color codes, quantum LDPC codes and hardware-specific methods. There is no single universal route that fits every platform.</p>
+<h2>What a breakthrough should demonstrate</h2>
+<p>A meaningful error-correction result should report the physical hardware, code, number of qubits, types of errors, logical error rate, number of correction cycles and comparison baseline. A logical qubit whose error rate improves as code resources increase is an important milestone. It is not by itself a complete fault-tolerant computer capable of running arbitrary useful algorithms at scale.</p>
+<p>Researchers must also demonstrate reliable logical gates, state preparation, measurement, decoding and system integration. Error correction consumes resources: extra qubits, control electronics, calibration, cooling or vacuum systems, and real-time classical processing may all be required.</p>
+<h2>Why the path is still challenging</h2>
+<p>Quantum hardware platforms face different engineering constraints. Superconducting systems typically require cryogenic operation; trapped-ion and neutral-atom systems rely on lasers, vacuum and precise control; photonic approaches face challenges in sources, detectors and loss. Improvements in one component do not automatically remove bottlenecks elsewhere.</p>
+<p>Scaling also requires manufacturing consistency and stable operation over long periods. A laboratory demonstration may use carefully calibrated equipment and specialist intervention. Commercial systems must maintain performance while users run workloads and operators manage failures.</p>
+<h2>Quantum computing and encryption</h2>
+<p>Quantum computers are not currently a reason to assume that all encrypted data can be broken today. However, sufficiently capable future quantum computers could threaten widely used public-key cryptography. Organizations should inventory cryptographic systems and plan migration to standardized post-quantum algorithms where appropriate.</p>
+<p>NIST has published post-quantum cryptography standards, including ML-KEM for key establishment and ML-DSA and SLH-DSA for digital signatures. These standards address the risk from future quantum attacks; they are not evidence that a large fault-tolerant quantum computer already exists.</p>
+<h2>How to follow progress responsibly</h2>
+<p>Look for peer-reviewed papers, technical reports and reproducible metrics. Distinguish a physical-qubit count from logical-qubit performance, a short demonstration from sustained operation, and a roadmap from a delivered system. Quantum error correction is real progress, but useful fault-tolerant computing depends on many linked advances rather than one headline result.</p>
         </div>
 
         <!-- AdSense Clean Mid-Article Placeholder -->
