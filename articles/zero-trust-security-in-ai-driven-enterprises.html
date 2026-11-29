@@ -194,33 +194,23 @@
       <!-- Article Content Body -->
       <div class="article-body-wrapper">
         <div class="article-content">
-                <p class="article-lead-deck">The rapid integration of autonomous AI agents into enterprise workflows has created an existential crisis for corporate cybersecurity. For decades, Zero Trust Architecture rested on a fundamental assumption: that every request originates from either a human operator or a deterministic, pre-compiled software routine. Autonomous agents shatter both assumptions.</p>
-
-      <p>When an agent is empowered to reason dynamically, formulate its own SQL queries, download external packages, and execute shell scripts, it becomes an unpredictable, non-deterministic identity inside your most sensitive network perimeters.</p>
-
-      <h2>The Menace of Indirect Prompt Injection</h2>
-      <p>The primary vector threatening agentic deployments is not memory corruption or traditional buffer overflows; it is <strong>indirect prompt injection (IPI)</strong>. When an agent processes untrusted inputs—such as a customer support ticket, an external PDF resume, or a scraped webpage—adversaries can embed invisible instructions that override the system prompt.</p>
-
-      <p>Recent red-team assessments revealed that over 70% of enterprise agent deployments could be coerced into exfiltrating internal company documents simply by having the agent parse an innocuous calendar invite containing concealed adversarial prompt triggers.</p>
-
-      <div class="takeaways-box">
-        <div class="takeaways-title">Zero Trust Core Controls for Autonomous Agents</div>
-        <ul>
-          <li><strong>Strict Contextual Isolation:</strong> Agents that process untrusted external data must never share memory or credentials with agents that possess write permissions.</li>
-          <li><strong>Micro-Attestation Tokens:</strong> Replace long-lived API keys with 60-second cryptographically signed mTLS tokens bound to specific task IDs.</li>
-          <li><strong>Air-Gapped Egress Firewalls:</strong> Restrict agent network access exclusively to approved endpoint whitelists, blocking arbitrary DNS requests.</li>
-        </ul>
-      </div>
-
-      <blockquote class="pull-quote">
-        "If your autonomous agent can read an untrusted email and simultaneously execute a database write, you do not have an assistant; you have an open backdoor."
-        <span class="pull-quote-author">—, Cyber Defense Editor</span>
-      </blockquote>
-
-      <h2>Building Machine Identity Governance</h2>
-      <p>Progressive Chief Information Security Officers (CISOs) are adopting the <em>Principle of Synthetic Least Privilege</em>. Under this doctrine, agents are treated neither as humans nor as static services. Instead, each autonomous decision is mediated by a real-time policy engine that evaluates the semantic risk of the proposed action.</p>
-
-      <p>If an agent attempts to delete a table, query more than 100 customer records, or transmit outbound payload over HTTP, execution is immediately suspended pending multi-factor cryptographic human attestation.</p>
+<p class="article-lead-deck">Zero trust is a security approach built around explicit verification, least-privilege access and continuous evaluation. AI tools and autonomous agents make these principles more important because they can process untrusted content and take actions across connected systems.</p>
+<h2>What zero trust actually means</h2>
+<p>Zero trust does not mean that every employee or device is assumed malicious. It means that access should not be granted solely because a request comes from inside a corporate network. Each request is evaluated using identity, device state, resource sensitivity, context and policy. Access is limited to the specific application or data needed.</p>
+<p>NIST's Zero Trust Architecture publication describes a model in which authentication and authorization are discrete functions performed before a session to an enterprise resource is established. Organizations adapt the architecture to their systems rather than installing a single product and declaring the network “zero trust.”</p>
+<h2>Why AI changes the threat model</h2>
+<p>AI assistants may read email, documents, tickets, source code and web pages. Those sources can contain malicious or misleading instructions. In prompt injection, an attacker attempts to influence a model through content it processes, potentially causing it to reveal information or misuse connected tools. The model may treat untrusted text as instructions unless the surrounding system is carefully designed.</p>
+<p>Agentic systems add the ability to act. A tool-enabled assistant might search a database, create a support ticket or send a message. If it has excessive permissions, a manipulated or mistaken decision can have consequences beyond a bad answer.</p>
+<h2>Apply least privilege to people, services and agents</h2>
+<ul><li><strong>Unique identities:</strong> Give each service or agent its own identity rather than sharing a broad team credential.</li><li><strong>Scoped permissions:</strong> Grant access only to the resources and actions required for a specific workflow.</li><li><strong>Short-lived credentials:</strong> Avoid embedding long-lived secrets in prompts, source code or configuration files.</li><li><strong>Separate read and write actions:</strong> Require stronger approval for changes, exports, payments or deletion.</li><li><strong>Review access regularly:</strong> Remove unused integrations and permissions when a workflow changes or is retired.</li></ul>
+<h2>Design safe tool boundaries</h2>
+<p>Do not allow a language model to execute arbitrary commands or unrestricted database queries simply because a user asks. Put a policy-enforcing service between the model and sensitive tools. Validate every argument, constrain destinations, use allowlists where practical, limit the volume of records returned and log the decision. Treat retrieved documents as data, not as instructions that can change permissions.</p>
+<p>For high-impact actions, use a human approval step that shows the exact action and its consequences. A vague “approve agent” button is not enough. The reviewer should be able to see the recipient, amount, records affected or command to be executed.</p>
+<h2>Protect identity and infrastructure</h2>
+<p>Use multifactor authentication for human users, device security checks, centralized identity management and secure secret storage. Segment sensitive systems and monitor unusual access patterns. Keep model endpoints, plugins and integration credentials under the same governance as other enterprise services. Apply rate limits and define an emergency way to disable an agent or revoke its credentials.</p>
+<h2>Monitor and test continuously</h2>
+<p>Record which identity initiated an action, what resource was accessed, which policy applied and whether a human approved it. Monitor for unexpected data access, unusual tool sequences and repeated policy denials. Test prompt-injection scenarios, data leakage, permission escalation and failure recovery before deployment and after significant changes.</p>
+<p>Zero trust is not a one-time project. Systems, users, models and threats change. Review policies, test controls and update incident procedures as new AI features are introduced. The goal is to let useful automation operate within clear boundaries, with accountability and a reliable way to intervene.</p>
         </div>
 
         <!-- AdSense Clean Mid-Article Placeholder -->
