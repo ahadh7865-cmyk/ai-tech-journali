@@ -194,80 +194,21 @@
       <!-- Article Content Body -->
       <div class="article-body-wrapper">
         <div class="article-content">
-                <p class="article-lead-deck">For the past two years, enterprise artificial intelligence has been dominated by chat interfaces—conversational widgets that waited for human input, answered queries, and remained fundamentally passive. As we enter late 2025, that paradigm is crumbling.</p>
-      
-      <p>In its place stands <strong>agentic AI</strong>: multi-agent autonomous architectures that perceive environment state, decompose complex high-level objectives into sequential milestones, call external APIs, evaluate their own code outputs, and self-heal when exceptions arise. What began as experimental research frameworks like AutoGPT and LangGraph has evolved into mission-critical corporate infrastructure.</p>
-
-      <h2>The Shift From Reactive Prompts to Stateful Multi-Agent DAGs</h2>
-      <p>Single-turn inference models, regardless of parameter count, suffer from intrinsic cognitive drift over extended horizons. When a task requires thirty distinct operations—such as reconciling financial discrepancies across heterogeneous ERPs, verifying compliance against regional statutes, and executing ledger commits—a single prompt inevitably fails.</p>
-
-      <p>Modern agentic pipelines resolve this limitation by dividing labor across specialized, fine-tuned agent roles:</p>
-      <ul>
-        <li><strong>The Planner Agent:</strong> Deconstructs the business objective into a verifiable dependency graph.</li>
-        <li><strong>The Executor Agents:</strong> Specialized sub-models equipped with sandboxed CLI tools, database connectors, and browser instances.</li>
-        <li><strong>The Critic &amp; Verification Agent:</strong> Executes formal unit tests, linter rules, and policy safety checks against intermediate artifacts before committing state changes.</li>
-      </ul>
-
-      <div class="takeaways-box">
-        <div class="takeaways-title">Key Architectural Principles for Production Agents</div>
-        <ul>
-          <li><strong>Deterministic Guardrails:</strong> Never grant an LLM unconstrained write access; enforce OpenAPI validation and granular OAuth token scopes.</li>
-          <li><strong>Idempotent Operations:</strong> Ensure every tool invocation can be retried without unintended side-effects or duplicate billing transactions.</li>
-          <li><strong>Persistent State Logs:</strong> Maintain immutable append-only flight recorders capturing all model reasoning traces and environment states.</li>
-        </ul>
-      </div>
-
-      <h2>Measuring Agent Reliability: Beyond Traditional Benchmarks</h2>
-      <p>Historically, organizations relied on static benchmarks such as MMLU or GSM8K to assess model competence. In an autonomous agent regime, these metrics provide virtually zero insight into operational reliability. Instead, engineering teams are standardizing on continuous simulation environments like WebArena and SWE-bench Verified.</p>
-
-      <div class="data-table-wrapper">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Architecture Pattern</th>
-              <th>Autonomy Horizon</th>
-              <th>Task Success Rate</th>
-              <th>Average Token Cost / Task</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Single-Turn Zero-Shot LLM</td>
-              <td>1 - 2 steps</td>
-              <td>34.2%</td>
-              <td>$0.004</td>
-            </tr>
-            <tr>
-              <td>Basic ReAct Loop</td>
-              <td>5 - 8 steps</td>
-              <td>58.7%</td>
-              <td>$0.042</td>
-            </tr>
-            <tr>
-              <td>Hierarchical Multi-Agent DAG</td>
-              <td>30+ steps</td>
-              <td>89.4%</td>
-              <td>$0.285</td>
-            </tr>
-            <tr>
-              <td>Verified Agent + Human Escrow</td>
-              <td>Unlimited</td>
-              <td>98.1%</td>
-              <td>$0.410</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <blockquote class="pull-quote">
-        "The future of enterprise software is not a chat box in the corner of your screen; it is an invisible committee of verified agents asynchronously shipping production workloads."
-        <span class="pull-quote-author">—, Lead AI Systems Editor</span>
-      </blockquote>
-
-      <h2>The Economic Impact: Shift Toward Outcome-Based Pricing</h2>
-      <p>As agents reliably execute end-to-end knowledge work, the SaaS business model is undergoing its most profound structural disruption since the advent of multi-tenant cloud hosting. Enterprise buyers are fiercely resisting per-seat licensing models for software that is primarily operated by autonomous synthetic workers.</p>
-
-      <p>Instead, pioneering software vendors are transitioning toward <em>outcome-based pricing</em>—billing customers based on reconciled invoices, resolved customer support tickets, or merged pull requests. For technology leaders, the imperative for 2026 is clear: architect your systems for agentic collaboration today, or risk being outpaced by organizations operating at synthetic velocity.</p>
+<p class="article-lead-deck">Agentic AI describes systems that can pursue a defined goal through multiple steps, use tools, observe results and decide what to do next. The promise is real, but so are the reliability and security challenges.</p>
+<h2>What makes a system an AI agent?</h2>
+<p>A conventional chatbot mainly responds to a prompt. An agentic workflow adds an operating loop: it receives a goal, plans a sequence of actions, calls tools such as search or a database, inspects the results and continues or asks for help. The model may decide the next step, while ordinary software controls permissions, state, retries and logging.</p>
+<p>The word “agent” is used broadly. Some products simply chain several model calls together; others can operate a browser, write files or coordinate specialized sub-agents. These designs are not equally autonomous. A useful evaluation begins by documenting exactly which actions the system can take, which tools it can access and when a human must approve a step.</p>
+<h2>A practical workflow, step by step</h2>
+<ol><li><strong>Define a bounded objective.</strong> Replace “manage customer operations” with a measurable task such as “draft a response using the approved knowledge base.”</li><li><strong>Gather context.</strong> Retrieve only the records needed for the task and label untrusted external content.</li><li><strong>Plan and act.</strong> Let the model propose a small number of tool calls. Validate each call against a schema and policy before execution.</li><li><strong>Check the result.</strong> Confirm that the action actually succeeded. A confident model message is not proof that a database update or email was completed.</li><li><strong>Escalate uncertainty.</strong> Require human review for money movement, account changes, legal decisions, sensitive data or irreversible operations.</li></ol>
+<h2>Why multi-step reliability is difficult</h2>
+<p>Errors compound across long workflows. A search result can be incomplete, a model can misunderstand a field, an API can time out, or an earlier assumption can become stale. A system that succeeds on one isolated benchmark may still fail when tools, permissions and changing real-world data are involved. The International AI Safety Report describes current AI capabilities as uneven: systems can perform strongly on some well-scoped tasks while making mistakes in longer workflows and producing inconsistent outputs.</p>
+<p>For this reason, measure task completion against a test set that resembles the real environment. Track successful completion, incorrect actions, recovery from tool failures, time, cost and the number of human interventions. Keep a trace of prompts, tool requests, responses and policy decisions so incidents can be reconstructed.</p>
+<h2>Security controls are part of the architecture</h2>
+<p>An agent should not inherit broad access simply because its model can reason about a task. Give each workflow the minimum permissions required. Separate read and write tools, restrict destinations, validate arguments, rate-limit calls and keep secrets outside model-visible prompts. Treat web pages, documents and emails as untrusted input: they may contain instructions designed to manipulate the agent.</p>
+<p>Start with low-risk, reversible tasks and expand only after testing. Use approval gates for high-impact actions, monitoring during operation and a reliable way to stop or roll back a workflow. The Australian Cyber Security Centre’s guidance on agentic AI similarly emphasizes security throughout design, deployment and operation, including human oversight and ongoing risk assessment.</p>
+<h2>Where agents are useful today</h2>
+<p>Reasonable early uses include summarizing a set of internal documents, preparing a draft support response, classifying incoming requests, creating a first-pass software issue report or assembling research with source links. In each case, the agent prepares work for a person or a controlled system rather than making an unreviewed consequential decision.</p>
+<p>Agentic AI is best understood as a new way to orchestrate models and software tools—not as a dependable digital employee. Its value depends on task boundaries, good data, reliable integrations and thoughtful oversight. Organizations should compare the complete workflow with a simpler script or conventional automation before adding an agent.</p>
         </div>
 
         <!-- AdSense Clean Mid-Article Placeholder -->
