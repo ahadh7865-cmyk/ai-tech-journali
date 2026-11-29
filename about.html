@@ -3,23 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — AI Tech Journal</title>
-  <meta name="description" content="Learn about AI Tech Journal, our editorial charter, investigative mission, ethics policy, and the technical journalists tracking the frontiers of artificial intelligence.">
+  <title>About AI Tech Journal — Mission &amp; Standards</title>
+  <meta name="description" content="AI Tech Journal is an independent technology publication covering artificial intelligence, computing, and deep tech.">
   <meta name="keywords" content="About AI Tech Journal, AI Newsroom, Tech Journalism, Editorial Standards">
-  <link rel="canonical" href="./about.html">
+  <link rel="canonical" href="https://ahadh7865-cmyk.github.io/ai-tech-journali/about.html">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="./about.html">
+  <meta property="og:site_name" content="AI Tech Journal">
+  <meta property="og:url" content="https://ahadh7865-cmyk.github.io/ai-tech-journali/about.html">
   <meta property="og:title" content="About Us — AI Tech Journal">
   <meta property="og:description" content="Independent technical journalism and analysis covering the frontier of artificial intelligence, computing architectures, and deep technology.">
-  <meta property="og:image" content="./assets/images/hero-ai-frontier.jpg">
+  <meta property="og:image" content="https://ahadh7865-cmyk.github.io/ai-tech-journali/assets/images/hero-ai-frontier.jpg">
   
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About Us — AI Tech Journal">
   <meta name="twitter:description" content="Independent technical journalism and analysis covering the frontier of artificial intelligence.">
-  <meta name="twitter:image" content="./assets/images/hero-ai-frontier.jpg">
+  <meta name="twitter:image" content="https://ahadh7865-cmyk.github.io/ai-tech-journali/assets/images/hero-ai-frontier.jpg">
+
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta name="theme-color" content="#07090e">
 
   <link rel="stylesheet" href="./assets/css/style.css">
   
@@ -33,10 +38,10 @@
     "publisher": {
       "@type": "NewsMediaOrganization",
       "name": "AI Tech Journal",
-      "url": "./index.html",
+      "url": "https://ahadh7865-cmyk.github.io/ai-tech-journali/",
       "logo": {
         "@type": "ImageObject",
-        "url": "./assets/images/logo.svg"
+        "url": "https://ahadh7865-cmyk.github.io/ai-tech-journali/assets/images/logo.svg"
       }
     }
   }
@@ -47,13 +52,13 @@
   <div class="top-bar">
     <div class="container">
       <div class="trending-ticker">
-        <span class="ticker-badge">Live Intel</span>
+        <span class="ticker-badge">Top Story</span>
         <a href="./articles/agentic-ai-autonomous-workflows-2025.html" class="ticker-headline">Agentic AI in 2025: From Conversational Chatbots to Autonomous Enterprise Workflows</a>
       </div>
       <div class="top-bar-meta">
         <span>Editorial Edition</span>
         <span>•</span>
-        <span>Updated Hourly</span>
+        <span>Independent AI Coverage</span>
         <span>•</span>
         <a href="./about.html" style="color:var(--text-secondary);">Editorial Standards</a>
       </div>
@@ -64,8 +69,8 @@
   <header class="site-header">
     <div class="container">
       <div class="header-main">
-        <a href="./index.html" class="brand" aria-label="AI Tech Journal Homepage">
-          <img src="./assets/images/logo.svg" alt="AI Tech Journal Logo" class="brand-logo" width="38" height="38">
+        <a href="./index.html" class="brand">
+          <img src="./assets/images/logo.svg" alt="AI Tech Journal Logo" class="brand-logo" width="38" height="38" decoding="async">
           <div class="brand-text">
             <span class="brand-title">AI Tech <span>Journal</span></span>
             <span class="brand-tagline">Frontier Technology &amp; AI Intelligence</span>
@@ -82,13 +87,13 @@
         </nav>
 
         <div class="header-actions">
-          <button class="search-trigger-btn" type="button" aria-label="Open Search">
-            <span>🔍</span>
+          <button class="search-trigger-btn" type="button">
+            <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
             <span>Search</span>
-            <kbd>Ctrl+K</kbd>
+            <kbd aria-hidden="true">Ctrl+K</kbd>
           </button>
-          <a href="#newsletter-signup" class="subscribe-btn-sm">Subscribe</a>
-          <button class="mobile-menu-toggle" type="button" aria-label="Toggle Navigation Menu">☰</button>
+          <a href="mailto:ahadh7865@gmail.com?subject=Subscribe%20to%20the%20AI%20Tech%20Journal%20briefing" class="subscribe-btn-sm">Subscribe</a>
+          <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-navigation"></button>
         </div>
       </div>
     </div>
@@ -108,7 +113,7 @@
     </div>
 
     <!-- Mobile Drawer -->
-    <div class="mobile-nav-drawer">
+    <div class="mobile-nav-drawer" id="mobile-navigation">
       <div class="mobile-nav-links">
         <a href="./index.html">Home</a>
         <a href="./categories/artificial-intelligence.html">Artificial Intelligence</a>
@@ -132,67 +137,78 @@
 
     <div class="page-body">
       <h2>Our Mission</h2>
-      <p>Founded in 2024, <strong>AI Tech Journal</strong> was created to bridge the critical gap between academic machine learning research papers and high-level enterprise technology reporting. As artificial intelligence transforms from theoretical research into pervasive infrastructure, engineers, technical founders, and industry leaders require rigorous, hype-free analysis based on first principles.</p>
-      
-      <p>We do not publish regurgitated press releases or AI-hallucinated fluff. Every report, breakdown, and technical evaluation is authored by experienced technologists and dedicated journalists committed to investigative integrity, verifiable benchmark data, and architectural clarity.</p>
+      <p><strong>AI Tech Journal</strong> was created to bridge the gap between academic machine learning research and enterprise technology reporting. As artificial intelligence moves from research demos into everyday infrastructure, engineers, technical founders, and product leaders need clear, hype-free analysis grounded in primary sources.</p>
+
+      <p>We aim to avoid press-release recycling and unverified marketing claims. Reporting prioritises papers, repository histories, documentation, and reproducible benchmarks, and we say plainly when a result is vendor-reported rather than independently verified.</p>
 
       <div class="takeaways-box">
         <div class="takeaways-title">Our Editorial Pillars</div>
         <ul>
-          <li><strong>Technical Rigor:</strong> We inspect model weights, benchmarking methodologies, system topologies, and source code before reporting claims.</li>
-          <li><strong>Editorial Independence:</strong> No vendor, venture firm, or cloud provider dictates our editorial coverage or influences our ratings.</li>
-          <li><strong>Transparency &amp; Ethics:</strong> We disclose all computational resources, testing environments, and potential financial affiliations.</li>
+          <li><strong>Technical Rigor:</strong> We prioritise primary sources: published papers, repository histories, documentation, and reproducible benchmarks.</li>
+          <li><strong>Editorial Independence:</strong> No vendor, venture firm, or cloud provider reviews or approves our coverage.</li>
+          <li><strong>Transparency &amp; Ethics:</strong> We label illustrative imagery, disclose open questions, and publish corrections when we get something wrong.</li>
         </ul>
       </div>
 
       <h2 id="standards">Editorial Standards &amp; Fact-Checking Policy</h2>
-      <p>Our editorial team follows a multi-tier review cycle before any article is approved for publication:</p>
+      <p>Our editorial process follows a review cycle before publication:</p>
       <ol>
-        <li><strong>Primary Source Verification:</strong> All claims regarding model efficiency, parameter counts, and benchmark metrics must cite peer-reviewed papers, open repository commit histories, or verifiable enterprise disclosures.</li>
-        <li><strong>Reproducibility Testing:</strong> When reviewing open-weight LLMs, developer tools, or hardware benchmarks, our staff conducts independent replication whenever practical.</li>
-        <li><strong>Correction Policy:</strong> If a factual error is discovered, we update the article immediately with a prominent timestamped correction note explaining what was changed.</li>
+        <li><strong>Primary Source Verification:</strong> Claims about model capability, efficiency, parameter counts, and benchmarks should point to peer-reviewed papers, repository histories, or verifiable public disclosures.</li>
+        <li><strong>Reproducibility:</strong> We prefer results that independent teams can reproduce, and we flag vendor-reported numbers as such.</li>
+        <li><strong>Correction Policy:</strong> If a factual error is found, we update the article and add a dated correction note explaining what changed.</li>
       </ol>
 
       <h2 id="ethics">AI Usage &amp; Generative Disclosure Policy</h2>
-      <p>At AI Tech Journal, we report on artificial intelligence—we do not outsource our critical journalism to it. Our editorial charter strictly mandates:</p>
+      <p>AI Tech Journal covers artificial intelligence, so we are explicit about how the site itself is produced:</p>
       <ul>
-        <li>All analysis, thesis formulation, and reporting are executed by human writers and editors.</li>
-        <li>We occasionally utilize language models for secondary research synthesis, data formatting, or copy editing, but human editors review every sentence prior to publication.</li>
-        <li>Any synthetic data, computer-generated visual diagrams, or AI-rendered illustrations are explicitly captioned as such.</li>
+        <li>Editorial responsibility for every article rests with the publication. Drafting and editing may involve language-model assistance, but published claims are meant to be checked against the sources cited.</li>
+        <li>Lead images and illustrations are illustrative rather than documentary photographs, and are not presented as evidence for a story.</li>
+        <li>Corrections and reader challenges are welcome, and substantive ones are reflected in the article.</li>
       </ul>
 
-      <h2>Editorial Board &amp; Key Contributors</h2>
+      <h2>Editorial Desks</h2>
       <div class="articles-grid" style="margin-top:24px;">
         <div class="article-card">
           <div class="article-card-thumb" style="aspect-ratio:1/1;">
-            <img src="./assets/images/author-elena.jpg" alt="Dr. Elena Rostova" onerror="this.src='./assets/images/fallback-image.svg'">
+            <img src="./assets/images/author-elena.jpg" alt="Dr. Elena Rostova" width="400" height="500" decoding="async" loading="lazy">
           </div>
           <div class="article-card-body">
             <h3 style="font-size:1.1rem; margin-bottom:4px; color:#fff;">Dr. Elena Rostova</h3>
             <span style="font-size:0.75rem; color:var(--accent-cyan); font-weight:700; text-transform:uppercase;">Lead AI Systems Editor</span>
-            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Former machine learning research scientist specializing in transformer architectures and agentic orchestration.</p>
+            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Desk covering foundation models, transformer architectures, agentic systems, and multimodal research.</p>
           </div>
         </div>
 
         <div class="article-card">
           <div class="article-card-thumb" style="aspect-ratio:1/1;">
-            <img src="./assets/images/author-marcus.jpg" alt="Marcus Vance" onerror="this.src='./assets/images/fallback-image.svg'">
+            <img src="./assets/images/author-marcus.jpg" alt="Marcus Vance" width="400" height="600" decoding="async" loading="lazy">
           </div>
           <div class="article-card-body">
             <h3 style="font-size:1.1rem; margin-bottom:4px; color:#fff;">Marcus Vance</h3>
             <span style="font-size:0.75rem; color:var(--accent-blue); font-weight:700; text-transform:uppercase;">Senior Quantum &amp; Hardware Reporter</span>
-            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Investigates quantum error correction, optical computing, and next-generation semiconductor fabrication nodes.</p>
+            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Desk covering quantum error correction, neuromorphic silicon, robotics, and semiconductor fabrication.</p>
           </div>
         </div>
 
         <div class="article-card">
           <div class="article-card-thumb" style="aspect-ratio:1/1;">
-            <img src="./assets/images/author-sophia.jpg" alt="Sophia Chen" onerror="this.src='./assets/images/fallback-image.svg'">
+            <img src="./assets/images/author-sophia.jpg" alt="Sophia Chen" width="400" height="599" decoding="async" loading="lazy">
           </div>
           <div class="article-card-body">
             <h3 style="font-size:1.1rem; margin-bottom:4px; color:#fff;">Sophia Chen</h3>
             <span style="font-size:0.75rem; color:var(--accent-emerald); font-weight:700; text-transform:uppercase;">Open Source &amp; DevTools Editor</span>
-            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Full-stack engineer focusing on local inference runtimes, WebGPU acceleration, and developer tooling.</p>
+            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Desk covering local inference runtimes, WebGPU and WebAssembly, and developer tooling.</p>
+          </div>
+        </div>
+
+        <div class="article-card">
+          <div class="article-card-thumb" style="aspect-ratio:1/1;">
+            <img src="./assets/images/author-david.jpg" alt="David K. Meyer" width="400" height="600" decoding="async" loading="lazy">
+          </div>
+          <div class="article-card-body">
+            <h3 style="font-size:1.1rem; margin-bottom:4px; color:#fff;">David K. Meyer</h3>
+            <span style="font-size:0.75rem; color:var(--accent-rose); font-weight:700; text-transform:uppercase;">Security &amp; Infrastructure Editor</span>
+            <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Desk covering zero trust, identity fraud and deepfakes, data-center power, and venture funding.</p>
           </div>
         </div>
       </div>
@@ -205,19 +221,19 @@
       <div class="footer-top">
         <div class="footer-brand-col">
           <a href="./index.html" class="brand" style="margin-bottom: 12px; display:inline-flex;">
-            <img src="./assets/images/logo.svg" alt="AI Tech Journal Logo" class="brand-logo" width="34" height="34">
+            <img src="./assets/images/logo.svg" alt="AI Tech Journal Logo" class="brand-logo" width="34" height="34" decoding="async">
             <div class="brand-text">
               <span class="brand-title" style="font-size:1.2rem;">AI Tech <span>Journal</span></span>
             </div>
           </a>
           <p>AI Tech Journal is an independent technology publication dedicated to rigorous technical journalism, frontier artificial intelligence research, software engineering paradigms, and deep tech analysis.</p>
           <div style="font-size: 0.8125rem; color: var(--text-muted);">
-            ISSN 2831-904X • Published Daily
+            Independent AI &amp; Frontier Technology Publication
           </div>
         </div>
 
         <div>
-          <h4 class="footer-col-title">Editorial Sections</h4>
+          <h3 class="footer-col-title">Editorial Sections</h3>
           <div class="footer-links">
             <a href="./categories/artificial-intelligence.html">Artificial Intelligence</a>
             <a href="./categories/technology.html">Technology</a>
@@ -230,7 +246,7 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Publication</h4>
+          <h3 class="footer-col-title">Publication</h3>
           <div class="footer-links">
             <a href="./about.html">About Us &amp; Mission</a>
             <a href="./about.html#standards">Editorial Standards</a>
@@ -242,7 +258,7 @@
         </div>
 
         <div>
-          <h4 class="footer-col-title">Legal &amp; Policy</h4>
+          <h3 class="footer-col-title">Legal &amp; Policy</h3>
           <div class="footer-links">
             <a href="./privacy.html">Privacy Policy (GDPR/CCPA)</a>
             <a href="./terms.html">Terms and Conditions</a>
@@ -255,7 +271,7 @@
 
       <div class="footer-bottom">
         <div>
-          &copy; 2025 AI Tech Journal. All rights reserved. Content protected by international copyright conventions.
+          &copy; 2025–2026 AI Tech Journal. All rights reserved.
         </div>
         <div class="footer-bottom-links">
           <a href="./privacy.html">Privacy</a>
@@ -283,7 +299,7 @@
   </div>
 
   <!-- Back to Top Button -->
-  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <button class="back-to-top" type="button" aria-label="Back to top"></button>
 
   <script src="./assets/js/articles-data.js"></script>
   <script src="./assets/js/main.js"></script>
