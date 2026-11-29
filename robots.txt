@@ -1,8 +1,5 @@
 User-agent: *
 Allow: /
 
-# Search-result pages add no indexable content
-Disallow: /search.html
-Disallow: /404.html
-
+# The internal search page uses a noindex directive.
 Sitemap: https://ahadh7865-cmyk.github.io/ai-tech-journali/sitemap.xml
